@@ -8,8 +8,9 @@ models:
         description: Hash representation of the business key
         tests:
           - relationships:
-              to: ref('hub_account')
-              field: account_pk_hash
+              arguments:
+                to: ref('hub_account')
+                field: account_pk_hash
       - name: hashdiff
         description: Hash representation of payload columns
       - name: load_datetime
@@ -24,8 +25,9 @@ models:
         description: Hash representation of the business key
         tests:
           - relationships:
-              to: ref('hub_contact')
-              field: contact_pk_hash
+              arguments:
+                to: ref('hub_contact')
+                field: contact_pk_hash
       - name: hashdiff
         description: Hash representation of payload columns
       - name: load_datetime
@@ -39,8 +41,9 @@ models:
       - name: opportunity_pk_hash
         tests:
           - relationships:
-              to: ref('hub_opportunity')
-              field: opportunity_pk_hash
+              arguments:
+                to: ref('hub_opportunity')
+                field: opportunity_pk_hash
         description: Hash representation of the business key
       - name: hashdiff
         description: Hash representation of payload columns
@@ -55,8 +58,9 @@ models:
       - name: lead_pk_hash
         tests:
           - relationships:
-              to: ref('hub_lead')
-              field: lead_pk_hash
+              arguments:
+                to: ref('hub_lead')
+                field: lead_pk_hash
         description: Hash representation of the business key
       - name: hashdiff
         description: Hash representation of payload columns
